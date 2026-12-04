@@ -1,0 +1,9 @@
+﻿class_name,count,mean_confidence_percent,share_percent
+trash_etc,440,66.3,35.09
+trash_plastic,380,71.67,30.3
+trash_metal,212,74.8,16.91
+trash_fishing_gear,60,76.85,4.78
+trash_fabric,57,83.1,4.55
+trash_wood,56,80.72,4.47
+trash_paper,36,70.03,2.87
+trash_rubber,13,84.21,1.04

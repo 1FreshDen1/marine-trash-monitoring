@@ -53,11 +53,21 @@ git clone https://github.com/1FreshDen1/marine-trash-monitoring.git
 cd marine-trash-monitoring
 ```
 
-2. Создайте виртуальное окружение и установите зависимости (Windows CMD):
+2. Создайте виртуальное окружение и установите зависимости:
+
+Windows (CMD):
 
 ```text
 python -m venv .venv
 .venv\Scripts\activate.bat
+pip install -r requirements.txt
+```
+
+macOS / Linux:
+
+```text
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
